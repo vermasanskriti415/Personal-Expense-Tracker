@@ -35,7 +35,7 @@ pip install -r requirements.txt
 python expense_tracker.py
 
 ## Project Author
-Student Name: Your Name
+Student Name: sanskriti, sonakshi
 
 ## Academic Project
 CSE101 - Python Programming
